@@ -1,4 +1,4 @@
- 🌍 Geospatial Data Analysis for Business Expansion
+
 
  📌 Project Overview
 This project focuses on analyzing business locations across different geographical regions using Python. It helps understand business distribution, revenue patterns, and identify potential areas for future expansion.
