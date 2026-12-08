@@ -1,0 +1,166 @@
+LocationID,LocationName,AddressLine,City,StateProvince,Country,PostalCode,Region,LocationType,Sum of AnnualRevenue,Sum of Employees,Sum of FloorSqft,OpenedDate
+LOC-4000,Sydney Standard,5759 Queen Boulevard,Sydney,New South Wales,Australia,5737,APAC,Standard,4962400,32,5892,2024-04-21
+LOC-4001,Berlin Flagship,4510 Hill Street,Berlin,Berlin,Germany,79485,EMEA,Flagship,20959200,108,13190,2009-06-28
+LOC-4002,Toronto Standard,6487 Meridian Way,Toronto,Ontario,Canada,G7A 0C9,North America,Standard,4515100,22,4546,2015-11-06
+LOC-4003,Munich Standard,5217 George Lane,Munich,Bavaria,Germany,94716,EMEA,Standard,2928400,16,5814,2010-06-03
+LOC-4004,Sao Paulo Standard,6326 Pine Way,Sao Paulo,Sao Paulo,Brazil,29505-787,LATAM,Standard,2691300,17,3780,2008-04-24
+LOC-4005,Guadalajara Kiosk,5925 Orchard Road,Guadalajara,Jalisco,Mexico,13717,LATAM,Kiosk,489200,6,321,2005-11-08
+LOC-4006,Osaka Kiosk,3765 Queen Street,Osaka,Osaka,Japan,307-3442,APAC,Kiosk,678300,8,232,2015-07-14
+LOC-4007,Tokyo Standard,5875 Harbor Boulevard,Tokyo,Tokyo,Japan,154-9490,APAC,Standard,8595900,37,4310,2019-07-05
+LOC-4008,Toronto Outlet,994 Kensington Lane,Toronto,Ontario,Canada,K3T 6S6,North America,Outlet,1579200,15,2225,2012-12-01
+LOC-4009,New York Outlet,588 Sunset Avenue,New York,New York,United States,48632,North America,Outlet,1795300,15,3074,2007-09-05
+LOC-4010,London Standard,4464 Sunset Terrace,London,England,United Kingdom,BM6 6WF,EMEA,Standard,6830700,38,3860,2020-08-21
+LOC-4011,Houston Kiosk,1194 Union Road,Houston,Texas,United States,94314,North America,Kiosk,302500,3,414,2023-12-06
+LOC-4012,Denver Standard,3999 Maple Boulevard,Denver,Colorado,United States,56082,North America,Standard,5216300,25,4914,2020-08-15
+LOC-4013,Frankfurt Standard,1146 Park Street,Frankfurt,Hesse,Germany,19660,EMEA,Standard,4565300,19,3038,2005-01-09
+LOC-4014,Munich Outlet,5873 Victoria Terrace,Munich,Bavaria,Germany,68361,EMEA,Outlet,1829600,20,2505,2012-04-12
+LOC-4015,Singapore Outlet,2480 Union Lane,Singapore,Singapore,Singapore,806120,APAC,Outlet,2219600,19,3055,2011-07-09
+LOC-4016,Denver Outlet,2563 King Boulevard,Denver,Colorado,United States,28543,North America,Outlet,1180500,9,2953,2009-07-10
+LOC-4017,Denver Outlet,2783 Central Terrace,Denver,Colorado,United States,20961,North America,Outlet,1562400,12,3735,2015-04-30
+LOC-4018,New York Standard,6576 Oak Street,New York,New York,United States,14155,North America,Standard,4855500,24,6985,2009-12-31
+LOC-4019,Sydney Standard,5634 Elm Lane,Sydney,New South Wales,Australia,6525,APAC,Standard,3783900,25,6244,2020-05-31
+LOC-4020,Vancouver Standard,6828 Albert Avenue,Vancouver,British Columbia,Canada,Z0H 7D3,North America,Standard,4785900,30,3005,2009-01-23
+LOC-4021,Munich Flagship,7330 Elm Street,Munich,Bavaria,Germany,34440,EMEA,Flagship,10344200,42,22739,2017-10-24
+LOC-4022,Denver Standard,9485 King Road,Denver,Colorado,United States,20597,North America,Standard,4274100,34,5458,2012-11-13
+LOC-4023,Paris Flagship,7324 Pine Road,Paris,Ile-de-France,France,93886,EMEA,Flagship,13796800,72,14417,2008-04-11
+LOC-4024,Boston Kiosk,8472 Union Avenue,Boston,Massachusetts,United States,92171,North America,Kiosk,1131500,8,441,2017-10-22
+LOC-4025,Munich Flagship,6952 Cedar Way,Munich,Bavaria,Germany,12587,EMEA,Flagship,15555400,88,14024,2021-11-21
+LOC-4026,Rio de Janeiro Flagship,4484 Commerce Street,Rio de Janeiro,Rio de Janeiro,Brazil,40213-233,LATAM,Flagship,24635400,99,19905,2020-12-23
+LOC-4027,Lyon Kiosk,4611 Park Avenue,Lyon,Auvergne-Rhone-Alpes,France,13643,EMEA,Kiosk,649900,5,534,2023-11-01
+LOC-4028,Manchester Kiosk,7739 Wellington Avenue,Manchester,England,United Kingdom,BE4 8WZ,EMEA,Kiosk,620700,7,301,2011-12-14
+LOC-4029,Seattle Standard,7008 Bridge Terrace,Seattle,Washington,United States,72944,North America,Standard,5468700,40,5717,2006-02-23
+LOC-4030,Montreal Kiosk,8818 Washington Way,Montreal,Quebec,Canada,B0G 6J5,North America,Kiosk,217400,3,328,2023-04-14
+LOC-4031,Berlin Standard,9281 Kensington Avenue,Berlin,Berlin,Germany,97927,EMEA,Standard,6928800,37,7087,2010-10-17
+LOC-4032,Tokyo Outlet,3838 Elm Avenue,Tokyo,Tokyo,Japan,271-8477,APAC,Outlet,1694200,12,1771,2022-04-02
+LOC-4033,Edinburgh Outlet,3747 Queen Boulevard,Edinburgh,Scotland,United Kingdom,CB9 1NP,EMEA,Outlet,901100,10,1706,2020-09-29
+LOC-4034,Manchester Outlet,7725 Commerce Terrace,Manchester,England,United Kingdom,ZM3 4TY,EMEA,Outlet,2130900,20,1616,2017-07-01
+LOC-4035,Manchester Flagship,1854 Wellington Lane,Manchester,England,United Kingdom,CE8 8GG,EMEA,Flagship,15108400,73,21440,2014-12-16
+LOC-4036,Osaka Standard,5793 Elm Plaza,Osaka,Osaka,Japan,722-2865,APAC,Standard,6161400,33,4515,2023-03-25
+LOC-4037,Singapore Flagship,6594 Industrial Way,Singapore,Singapore,Singapore,288810,APAC,Flagship,15591400,61,19587,2009-07-18
+LOC-4038,Manchester Outlet,1507 Sunset Road,Manchester,England,United Kingdom,VH2 5XB,EMEA,Outlet,1446800,11,3657,2012-08-19
+LOC-4039,Tokyo Outlet,2402 Industrial Terrace,Tokyo,Tokyo,Japan,260-8492,APAC,Outlet,901200,9,3703,2013-06-25
+LOC-4040,Houston Standard,8232 George Terrace,Houston,Texas,United States,69287,North America,Standard,3666600,19,3616,2018-11-09
+LOC-4041,Bangalore Standard,3285 Broadway Boulevard,Bangalore,Karnataka,India,662535,APAC,Standard,4035100,22,3990,2011-08-18
+LOC-4042,Lyon Outlet,2541 Pine Avenue,Lyon,Auvergne-Rhone-Alpes,France,97518,EMEA,Outlet,966200,10,1965,2007-07-19
+LOC-4043,Houston Standard,9637 Orchard Boulevard,Houston,Texas,United States,59878,North America,Standard,5822000,37,7772,2019-10-09
+LOC-4044,Boston Flagship,9283 Hill Lane,Boston,Massachusetts,United States,94875,North America,Flagship,11233100,44,21059,2007-01-12
+LOC-4045,Munich Standard,3186 Washington Lane,Munich,Bavaria,Germany,50745,EMEA,Standard,6745300,37,5257,2021-01-15
+LOC-4046,Boston Kiosk,8203 Oak Road,Boston,Massachusetts,United States,13094,North America,Kiosk,458500,6,358,2021-08-19
+LOC-4047,Berlin Outlet,2872 Bridge Boulevard,Berlin,Berlin,Germany,66225,EMEA,Outlet,1690600,14,2451,2008-04-28
+LOC-4048,Houston Standard,5132 River Lane,Houston,Texas,United States,81527,North America,Standard,8249700,38,5946,2015-03-14
+LOC-4049,Mumbai Standard,9566 Elm Boulevard,Mumbai,Maharashtra,India,528819,APAC,Standard,5412400,32,4770,2014-10-10
+LOC-4050,Melbourne Standard,2075 Wellington Lane,Melbourne,Victoria,Australia,5577,APAC,Standard,2787500,23,6737,2006-12-19
+LOC-4051,Bangalore Standard,3272 Commerce Terrace,Bangalore,Karnataka,India,729026,APAC,Standard,4488400,26,7853,2010-06-06
+LOC-4052,New York Kiosk,4986 Lincoln Road,New York,New York,United States,74839,North America,Kiosk,284400,3,549,2022-04-06
+LOC-4053,Melbourne Standard,3782 Kensington Avenue,Melbourne,Victoria,Australia,4542,APAC,Standard,5846500,30,3186,2017-11-29
+LOC-4054,Frankfurt Kiosk,6266 King Avenue,Frankfurt,Hesse,Germany,91920,EMEA,Kiosk,824600,7,305,2013-01-05
+LOC-4055,Munich Outlet,7880 Union Plaza,Munich,Bavaria,Germany,62882,EMEA,Outlet,2279300,13,3616,2021-07-01
+LOC-4056,Toronto Standard,5806 King Lane,Toronto,Ontario,Canada,X8S 5H6,North America,Standard,3533300,17,4548,2016-08-31
+LOC-4057,Guadalajara Kiosk,4595 Cedar Lane,Guadalajara,Jalisco,Mexico,99871,LATAM,Kiosk,506500,7,523,2007-11-02
+LOC-4058,Denver Flagship,2369 Grand Street,Denver,Colorado,United States,29515,North America,Flagship,19695700,70,13088,2019-10-08
+LOC-4059,Toronto Standard,2098 Elm Avenue,Toronto,Ontario,Canada,S4P 7Z7,North America,Standard,5015400,40,5161,2005-10-16
+LOC-4060,Boston Kiosk,8375 Wellington Road,Boston,Massachusetts,United States,74791,North America,Kiosk,401500,5,412,2022-03-14
+LOC-4061,Atlanta Kiosk,5448 George Road,Atlanta,Georgia,United States,51623,North America,Kiosk,387100,4,282,2014-02-03
+LOC-4062,Denver Standard,8897 Waterloo Terrace,Denver,Colorado,United States,43385,North America,Standard,5783100,28,4628,2019-07-31
+LOC-4063,Houston Standard,2484 Main Boulevard,Houston,Texas,United States,80624,North America,Standard,5080700,27,5048,2021-09-03
+LOC-4064,Munich Outlet,1737 Victoria Way,Munich,Bavaria,Germany,57575,EMEA,Outlet,1642500,11,2687,2007-01-04
+LOC-4065,Toronto Flagship,1947 Maple Road,Toronto,Ontario,Canada,K0L 3K3,North America,Flagship,24812400,92,13355,2011-07-01
+LOC-4066,Montreal Kiosk,5395 Lake Street,Montreal,Quebec,Canada,D3E 0Y7,North America,Kiosk,634300,6,598,2019-12-10
+LOC-4067,Atlanta Outlet,7474 Meridian Terrace,Atlanta,Georgia,United States,40009,North America,Outlet,2331400,19,1893,2023-05-19
+LOC-4068,Vancouver Standard,6268 Kensington Street,Vancouver,British Columbia,Canada,W8C 8R3,North America,Standard,5096800,25,7974,2009-01-16
+LOC-4069,Munich Outlet,4457 Victoria Lane,Munich,Bavaria,Germany,54841,EMEA,Outlet,3028300,20,3843,2023-11-04
+LOC-4070,Denver Standard,8778 Kensington Street,Denver,Colorado,United States,42640,North America,Standard,8436900,36,3842,2016-02-06
+LOC-4071,Sydney Outlet,3567 Victoria Lane,Sydney,New South Wales,Australia,6200,APAC,Outlet,1778300,13,2414,2005-04-13
+LOC-4072,Boston Standard,2692 Hill Lane,Boston,Massachusetts,United States,35111,North America,Standard,4237300,26,6975,2015-11-12
+LOC-4073,Mexico City Flagship,2954 Elm Lane,Mexico City,Mexico City,Mexico,12062,LATAM,Flagship,37448200,115,17274,2021-01-13
+LOC-4074,Sydney Kiosk,2196 Lake Plaza,Sydney,New South Wales,Australia,7479,APAC,Kiosk,379600,5,453,2016-07-19
+LOC-4075,Melbourne Standard,9121 Hill Plaza,Melbourne,Victoria,Australia,6034,APAC,Standard,4983800,31,4429,2011-06-05
+LOC-4076,New York Standard,2814 Pine Avenue,New York,New York,United States,52163,North America,Standard,4299200,27,4221,2013-09-19
+LOC-4077,Miami Standard,792 Albert Road,Miami,Florida,United States,45448,North America,Standard,4103000,16,6724,2005-11-19
+LOC-4078,Mumbai Standard,5500 Harbor Street,Mumbai,Maharashtra,India,992343,APAC,Standard,6663200,40,5443,2024-01-22
+LOC-4079,Melbourne Outlet,4396 Lake Boulevard,Melbourne,Victoria,Australia,2533,APAC,Outlet,2012000,12,3792,2013-08-28
+LOC-4080,London Outlet,617 River Avenue,London,England,United Kingdom,LJ9 5WC,EMEA,Outlet,1979400,17,1992,2009-05-11
+LOC-4081,Munich Outlet,7937 Pine Plaza,Munich,Bavaria,Germany,48348,EMEA,Outlet,2579300,18,2172,2021-08-13
+LOC-4082,Atlanta Standard,3975 Park Plaza,Atlanta,Georgia,United States,51535,North America,Standard,2844700,19,7572,2007-07-02
+LOC-4083,Melbourne Outlet,9842 Maple Boulevard,Melbourne,Victoria,Australia,5056,APAC,Outlet,3522400,20,3130,2019-08-02
+LOC-4084,Bangalore Standard,7908 Industrial Terrace,Bangalore,Karnataka,India,834231,APAC,Standard,4998700,21,4106,2008-07-09
+LOC-4085,London Flagship,6337 Oak Plaza,London,England,United Kingdom,SC8 1MT,EMEA,Flagship,37593100,116,10185,2022-07-25
+LOC-4086,Seattle Standard,5001 River Boulevard,Seattle,Washington,United States,72721,North America,Standard,5687400,32,3008,2016-06-20
+LOC-4087,Vancouver Flagship,1322 Union Road,Vancouver,British Columbia,Canada,T3Y 0H2,North America,Flagship,25450900,77,17475,2022-11-04
+LOC-4088,New York Standard,3710 Queen Lane,New York,New York,United States,40445,North America,Standard,7098400,32,3859,2013-12-02
+LOC-4089,Seattle Standard,9888 Oak Way,Seattle,Washington,United States,38188,North America,Standard,2107500,15,4421,2008-09-06
+LOC-4090,Guadalajara Flagship,7576 Meridian Street,Guadalajara,Jalisco,Mexico,83257,LATAM,Flagship,16333400,50,15078,2014-09-12
+LOC-4091,Denver Standard,2420 Waterloo Road,Denver,Colorado,United States,12625,North America,Standard,5303600,34,5734,2013-11-30
+LOC-4092,Guadalajara Outlet,5189 River Way,Guadalajara,Jalisco,Mexico,94654,LATAM,Outlet,983300,9,1508,2011-05-20
+LOC-4093,Mexico City Standard,4276 Main Boulevard,Mexico City,Mexico City,Mexico,12453,LATAM,Standard,6898300,39,3700,2006-04-25
+LOC-4094,Manchester Outlet,4848 Victoria Terrace,Manchester,England,United Kingdom,ZT9 7MK,EMEA,Outlet,1805700,13,1672,2005-10-15
+LOC-4095,Singapore Standard,5528 George Boulevard,Singapore,Singapore,Singapore,207757,APAC,Standard,7382200,39,3275,2006-09-13
+LOC-4096,Melbourne Standard,3370 Kensington Boulevard,Melbourne,Victoria,Australia,4658,APAC,Standard,7760500,38,5726,2020-02-10
+LOC-4097,Munich Standard,5520 Cedar Boulevard,Munich,Bavaria,Germany,16959,EMEA,Standard,4464000,23,5004,2010-05-09
+LOC-4098,Denver Standard,4636 River Plaza,Denver,Colorado,United States,21103,North America,Standard,5871300,28,3296,2012-02-12
+LOC-4099,Seattle Flagship,3163 Harbor Terrace,Seattle,Washington,United States,87258,North America,Flagship,21382900,90,15241,2021-01-17
+LOC-4100,Tokyo Kiosk,5125 Cedar Plaza,Tokyo,Tokyo,Japan,974-5361,APAC,Kiosk,239300,3,462,2017-09-29
+LOC-4101,Miami Standard,9785 Market Avenue,Miami,Florida,United States,59314,North America,Standard,4642400,33,4061,2021-07-09
+LOC-4102,Toronto Standard,4769 Hill Lane,Toronto,Ontario,Canada,R9W 0H4,North America,Standard,5792300,35,7099,2018-07-23
+LOC-4103,Singapore Outlet,6214 Harbor Terrace,Singapore,Singapore,Singapore,665181,APAC,Outlet,1056000,10,2083,2014-12-10
+LOC-4104,Sydney Standard,3519 Orchard Street,Sydney,New South Wales,Australia,7438,APAC,Standard,5549500,36,7227,2022-05-13
+LOC-4105,Melbourne Outlet,1939 Grand Plaza,Melbourne,Victoria,Australia,5990,APAC,Outlet,1775000,15,3955,2013-09-23
+LOC-4106,Manchester Standard,8229 Waterloo Plaza,Manchester,England,United Kingdom,LF1 7NB,EMEA,Standard,4067200,17,4658,2008-11-28
+LOC-4107,Bangalore Standard,6977 Nelson Road,Bangalore,Karnataka,India,353273,APAC,Standard,2535600,17,4058,2022-01-01
+LOC-4108,Guadalajara Outlet,5873 Commerce Lane,Guadalajara,Jalisco,Mexico,13155,LATAM,Outlet,2425300,20,3507,2020-01-06
+LOC-4109,Osaka Standard,3863 Elm Boulevard,Osaka,Osaka,Japan,851-3089,APAC,Standard,4466200,29,3580,2011-02-20
+LOC-4110,Boston Outlet,5527 Nelson Way,Boston,Massachusetts,United States,91906,North America,Outlet,3200200,18,3051,2011-08-14
+LOC-4111,Tokyo Standard,2478 King Lane,Tokyo,Tokyo,Japan,623-4503,APAC,Standard,3779200,17,5195,2007-07-26
+LOC-4112,Chicago Kiosk,8263 Harbor Avenue,Chicago,Illinois,United States,33976,North America,Kiosk,343000,4,342,2011-09-02
+LOC-4113,Houston Outlet,3701 Pine Terrace,Houston,Texas,United States,53194,North America,Outlet,1345700,10,1565,2016-06-12
+LOC-4114,Montreal Outlet,1290 Central Road,Montreal,Quebec,Canada,Y1A 7V4,North America,Outlet,2629300,20,3722,2008-03-20
+LOC-4115,Singapore Outlet,4410 Church Lane,Singapore,Singapore,Singapore,369982,APAC,Outlet,2401000,19,3317,2007-03-12
+LOC-4116,Seattle Standard,2008 Kensington Way,Seattle,Washington,United States,58772,North America,Standard,6113500,35,6586,2017-05-16
+LOC-4117,Osaka Kiosk,7920 Wellington Avenue,Osaka,Osaka,Japan,182-5073,APAC,Kiosk,524500,4,597,2010-03-14
+LOC-4118,Munich Flagship,5444 Cedar Plaza,Munich,Bavaria,Germany,43430,EMEA,Flagship,24590000,66,20544,2015-02-11
+LOC-4119,Melbourne Flagship,6644 Elm Terrace,Melbourne,Victoria,Australia,6249,APAC,Flagship,27460000,111,10338,2021-01-07
+LOC-4120,London Kiosk,5788 Harbor Street,London,England,United Kingdom,VA1 9KA,EMEA,Kiosk,632400,8,305,2012-10-17
+LOC-4121,Chicago Outlet,6704 Meridian Plaza,Chicago,Illinois,United States,17255,North America,Outlet,2883800,16,2952,2015-12-14
+LOC-4122,Singapore Standard,1374 Main Lane,Singapore,Singapore,Singapore,458231,APAC,Standard,6647700,35,5761,2010-09-02
+LOC-4123,Edinburgh Flagship,8944 Nelson Street,Edinburgh,Scotland,United Kingdom,NB7 9TX,EMEA,Flagship,21028900,79,18845,2024-03-08
+LOC-4124,Atlanta Flagship,3378 Elm Avenue,Atlanta,Georgia,United States,84711,North America,Flagship,23861800,88,14097,2010-07-15
+LOC-4125,Atlanta Kiosk,7502 Church Street,Atlanta,Georgia,United States,88178,North America,Kiosk,318900,4,226,2024-03-27
+LOC-4126,Vancouver Kiosk,5565 Maple Street,Vancouver,British Columbia,Canada,T9J 2D1,North America,Kiosk,664900,8,498,2012-06-04
+LOC-4127,Atlanta Standard,1007 Pine Plaza,Atlanta,Georgia,United States,29134,North America,Standard,4128300,19,7820,2022-03-16
+LOC-4128,Atlanta Kiosk,8837 Washington Avenue,Atlanta,Georgia,United States,44301,North America,Kiosk,402400,5,484,2018-08-19
+LOC-4129,London Outlet,2415 Lincoln Way,London,England,United Kingdom,KC1 5EC,EMEA,Outlet,2279700,20,2541,2024-01-17
+LOC-4130,Munich Flagship,2352 Commerce Plaza,Munich,Bavaria,Germany,31385,EMEA,Flagship,15555000,58,15747,2007-03-16
+LOC-4131,Denver Flagship,1225 Hill Terrace,Denver,Colorado,United States,77622,North America,Flagship,16583300,59,10632,2018-05-06
+LOC-4132,Tokyo Standard,7383 King Street,Tokyo,Tokyo,Japan,900-6053,APAC,Standard,3728200,28,6016,2020-12-14
+LOC-4133,Manchester Standard,5793 Lake Way,Manchester,England,United Kingdom,PC4 4TF,EMEA,Standard,3349500,17,6799,2018-06-06
+LOC-4134,Seattle Standard,4055 Station Way,Seattle,Washington,United States,36453,North America,Standard,3741900,18,3500,2010-11-01
+LOC-4135,Frankfurt Standard,9736 King Avenue,Frankfurt,Hesse,Germany,58502,EMEA,Standard,4390200,18,7994,2021-06-04
+LOC-4136,Denver Standard,547 Park Avenue,Denver,Colorado,United States,53609,North America,Standard,3473500,22,6157,2005-05-04
+LOC-4137,Rio de Janeiro Kiosk,3603 Church Road,Rio de Janeiro,Rio de Janeiro,Brazil,74998-209,LATAM,Kiosk,398600,4,449,2016-10-23
+LOC-4138,Miami Outlet,9426 Victoria Street,Miami,Florida,United States,22983,North America,Outlet,2041600,15,2136,2012-11-16
+LOC-4139,Mexico City Kiosk,9298 Station Way,Mexico City,Mexico City,Mexico,48846,LATAM,Kiosk,579700,5,576,2015-04-12
+LOC-4140,Mumbai Flagship,1874 Commerce Plaza,Mumbai,Maharashtra,India,799824,APAC,Flagship,25952000,96,8095,2023-11-01
+LOC-4141,Toronto Kiosk,980 King Avenue,Toronto,Ontario,Canada,X2F 1C0,North America,Kiosk,466000,4,509,2011-04-25
+LOC-4142,Vancouver Standard,9723 Meridian Lane,Vancouver,British Columbia,Canada,F0K 9Z7,North America,Standard,3270600,15,5042,2007-03-24
+LOC-4143,Sao Paulo Outlet,8396 Grand Road,Sao Paulo,Sao Paulo,Brazil,55525-194,LATAM,Outlet,1135600,9,3120,2018-05-09
+LOC-4144,Sao Paulo Standard,495 Nelson Terrace,Sao Paulo,Sao Paulo,Brazil,16699-573,LATAM,Standard,4018900,20,5415,2013-02-12
+LOC-4145,Montreal Outlet,978 Market Way,Montreal,Quebec,Canada,Y5Z 7G3,North America,Outlet,1975700,15,1853,2017-05-30
+LOC-4146,Montreal Standard,864 Hill Lane,Montreal,Quebec,Canada,R4L 4A9,North America,Standard,6732200,35,4735,2005-06-06
+LOC-4147,Seattle Outlet,8180 Central Street,Seattle,Washington,United States,23828,North America,Outlet,1592500,18,3763,2010-01-20
+LOC-4148,Manchester Outlet,8352 Nelson Street,Manchester,England,United Kingdom,AL5 7PX,EMEA,Outlet,1015000,9,2211,2015-06-30
+LOC-4149,Berlin Outlet,9140 Cedar Way,Berlin,Berlin,Germany,47777,EMEA,Outlet,1178100,8,1771,2018-02-02
+LOC-4150,Munich Outlet,3493 Sunset Avenue,Munich,Bavaria,Germany,45756,EMEA,Outlet,2629700,19,2857,2005-07-10
+LOC-4151,Boston Kiosk,1203 Church Lane,Boston,Massachusetts,United States,75299,North America,Kiosk,789300,7,395,2010-02-21
+LOC-4152,Montreal Flagship,9573 Queen Way,Montreal,Quebec,Canada,V2R 6F6,North America,Flagship,25700100,119,21442,2006-06-01
+LOC-4153,Bangalore Standard,9327 Albert Plaza,Bangalore,Karnataka,India,893498,APAC,Standard,2391700,16,5021,2010-03-13
+LOC-4154,Mexico City Outlet,6776 Queen Road,Mexico City,Mexico City,Mexico,55906,LATAM,Outlet,1622900,19,3710,2018-02-27
+LOC-4155,Seattle Standard,1953 River Plaza,Seattle,Washington,United States,93869,North America,Standard,7405300,36,6118,2023-08-15
+LOC-4156,Singapore Standard,5671 Hill Terrace,Singapore,Singapore,Singapore,733201,APAC,Standard,7500200,38,3164,2019-04-27
+LOC-4157,Frankfurt Standard,5026 Wellington Lane,Frankfurt,Hesse,Germany,34351,EMEA,Standard,6239300,40,6997,2008-04-18
+LOC-4158,Denver Outlet,7830 Broadway Lane,Denver,Colorado,United States,13571,North America,Outlet,2183700,19,2842,2011-09-13
+LOC-4159,Sydney Standard,9889 Washington Lane,Sydney,New South Wales,Australia,4920,APAC,Standard,8244900,39,7537,2014-03-02
+LOC-4160,Miami Standard,9086 Victoria Lane,Miami,Florida,United States,19445,North America,Standard,5270300,28,7788,2007-01-08
+LOC-4161,Berlin Flagship,3674 Albert Way,Berlin,Berlin,Germany,54169,EMEA,Flagship,21544100,89,16645,2009-05-29
+LOC-4162,London Flagship,5751 Church Road,London,England,United Kingdom,GG5 8WG,EMEA,Flagship,11802500,61,13055,2005-01-08
+LOC-4163,Munich Standard,4502 Elm Avenue,Munich,Bavaria,Germany,73620,EMEA,Standard,4156700,27,6564,2024-06-03
+LOC-4164,London Standard,4457 Commerce Street,London,England,United Kingdom,ER6 6RJ,EMEA,Standard,3121400,20,4701,2010-10-23
