@@ -1,53 +1,51 @@
+# Geographic Product Demand Dataset
 
+## Dataset Description
 
- 📌 Project Overview
-This project focuses on analyzing business locations across different geographical regions using Python. It helps understand business distribution, revenue patterns, and identify potential areas for future expansion.
+This dataset contains ten million synthetically generated sales transactions from various geographic locations across the globe. It includes details on product sales, revenue, geographic coordinates, and other relevant features that can be used for analyzing geographic influences on product demand.
 
-🎯 Objectives
-- Analyze business locations across cities and regions.
-- Compare regional revenue and business distribution.
-- Create geographical visualizations.
-- Identify potential business expansion areas.
+### File Information:
 
-📂 Dataset Description
-**Dataset:** Business Locations Directory
+- **File Name:** `geographic_product_demand_dataset_10M.csv`
+- **Number of Records:** 10,000,000
+- **Size:** Approximately 903 MB
+- **Columns:** 11
 
-- Total Records: 165
-- Total Columns: 13
-- Unique Cities: 30
-- Unique Countries: 11
-- Geographical Regions: 4
+### Columns Description:
 
- 🛠️ Technologies Used
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Folium
-- Google Colab
+1. **Location ID**: A unique identifier for each location.
+2. **City**: The city where the sales occurred.
+3. **State**: The state where the sales occurred, if applicable.
+4. **Country**: The country where the sales occurred.
+5. **Latitude**: Latitude coordinates for the sales location.
+6. **Longitude**: Longitude coordinates for the sales location.
+7. **Product ID**: A unique identifier for each product.
+8. **Product Category**: The category of the product (e.g., Tablet, Washing Machine).
+9. **Sales Volume**: The number of units sold in the transaction.
+10. **Sales Revenue**: The revenue generated from the sale.
+11. **Date**: The date of the sales transaction (in YYYY-MM-DD format).
 
-⚙️ Project Implementation
-1. Loaded and explored the dataset.
-2. Checked missing values and duplicate records.
-3. Analyzed business distribution by region and city.
-4. Compared annual revenue across geographical regions.
-5. Created visualizations and interactive maps using Folium.
-6. Identified potential cities for business expansion.
+## Usage
 
- 📊 Key Findings
-- North America has the highest number of business locations.
-- EMEA and APAC also show significant business presence.
-- LATAM has comparatively fewer business locations.
-- Revenue patterns vary across different cities and regions.
+This dataset is designed for geospatial analysis of product demand, sales forecasting, and machine learning tasks. You can explore geographic patterns in consumer demand and analyze how product categories and sales revenues vary across different regions.
 
-💡 Business Insights
-Geographical analysis helps understand business distribution and identify cities for further market research and expansion opportunities.
+### Example Use Cases:
 
-🚀 Future Enhancements
-- Include customer-demand and population data.
-- Analyze competitor locations.
-- Develop an interactive dashboard.
-- Explore machine learning for expansion predictions.
+- **Sales Analysis**: Explore how different regions vary in terms of demand for luxury goods versus essential goods.
+- **Geospatial Analysis**: Visualize the geographic distribution of sales volumes and revenues.
+- **Time Series Analysis**: Investigate how product demand changes over time and across different regions.
+- **Machine Learning**: Build models to predict sales revenue based on geographic and product-related factors.
 
-🏁 Conclusion
-This project helped me understand how Python and data visualization techniques can be used to analyze geographical business data and support business decisions.
+### Data Preprocessing Tips:
+
+- Convert the `Date` column to a datetime format before conducting temporal analysis.
+- Use one-hot encoding for categorical variables like `Product Category` if applying machine learning models.
+- Utilize latitude and longitude coordinates for geospatial visualizations.
+
+## License
+
+This dataset is synthetic and does not contain any real-world data. It is free to use for research and educational purposes.
+
+## Acknowledgements
+
+This dataset was synthetically generated to facilitate research in geographic influences on product demand. If you use this dataset in your work, please cite this project accordingly.
